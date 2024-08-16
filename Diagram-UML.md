@@ -2,27 +2,22 @@
 
 ## Schéma d'architecture
 
-+-----------------------------+
 |        Main Script          |
 |-----------------------------|
 | - argparse                  |
 | - Initial scan & CSV write  |
 | - Observer setup & start    |
 | - Shell cmdloop             |
-+-----------------------------+
                 |
                 v
-+-----------------------------+
 |         Functions           |
 |-----------------------------|
 | - get_metadata(file_path)   |
 | - scan_dir(directory)       |
 | - write_csv(metadata, csv_path) |
 | - log_event(message)        |
-+-----------------------------+
                 |
                 v
-+-----------------------------+
 |          Classes            |
 |-----------------------------|
 | Monitor (FileSystemEventHandler) |
@@ -39,12 +34,10 @@
 |-----------------------------|
 | FileWriter (Shell)          |
 | - do_create(arg)            |
-+-----------------------------+
                 |
                 v
-+-----------------------------+
+
 |        Watchdog Observer    |
 |-----------------------------|
 | - Monitors directory        |
 | - Triggers Monitor events   |
-+-----------------------------+
